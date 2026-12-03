@@ -1,0 +1,11 @@
+<div class="field">
+  <label [for]="fieldId()">{{ label() }}</label>
+
+  <ng-content></ng-content>
+
+  @if (error()) {
+    <p class="field-error" [id]="fieldId() + '-error'">
+      {{ error() }}
+    </p>
+  }
+</div>

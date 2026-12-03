@@ -1,0 +1,12 @@
+<button
+  class="button"
+  [type]="type()"
+  [disabled]="disabled() || loading()"
+  [attr.aria-busy]="loading()"
+>
+  @if (loading()) {
+    Chargement…
+  } @else {
+    <ng-content></ng-content>
+  }
+</button>

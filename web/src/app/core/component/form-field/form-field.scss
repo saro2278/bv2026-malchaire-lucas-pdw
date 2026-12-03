@@ -1,0 +1,14 @@
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+label {
+  font-weight: bold;
+}
+
+.field-error {
+  margin: 0;
+  color: var(--color-danger);
+  font-size: 14px;
+}
